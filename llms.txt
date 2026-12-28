@@ -6,6 +6,7 @@
 - Vigilstone on the parent company site: https://rampartvigilancepublishing.com/vigilstone/
 - Parent company: Rampart Vigilance Publishing LLC — https://rampartvigilancepublishing.com/
 - Division: Division 1 — RVP Technologies, Rampart Vigilance Publishing LLC (TX SOS File #805847716)
+- Platforms: version 1 is planned for iPhone (iOS), and a web app is part of the core build. Android and Desktop apps are planned and on the roadmap; they are not yet available. Coming Q3 2027.
 - Status: Coming Q3 2027. No products or subscriptions are currently for sale. Joining the early-access waitlist is free.
 - Early-access waitlist: https://otter1029.github.io/vigilstone-web/#waitlist
 - Address: 610 Highway 39, Unit B, Ingram, TX 78025

@@ -131,8 +131,11 @@
       role: value("role"),
       plan_interest: value("plan_interest"),
       notes: value("notes"),
-      source: "vigilstone-waitlist",
-      source_page: "https://otter1029.github.io/vigilstone-web/",
+      source: "vigilstone-web (standalone site; target domain vigilstoneapp.com)",
+      source_site: "vigilstone-web",
+      source_page: window.location.origin + window.location.pathname,
+      source_url: window.location.origin + window.location.pathname,
+      target_domain: "vigilstoneapp.com",
       website_hp: value("website_hp")
     };
     if (/^\[TEST\]/i.test(payload.contact_name) || /^\[TEST\]/i.test(payload.organization_name)) {
